@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>InternPilot - Internship Task Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2>InternPilot</h2>
+
+<ul>
+
+<li><a href="#">Dashboard</a></li>
+<li><a href="#">Tasks</a></li>
+<li><a href="#">Analytics</a></li>
+<li><a href="#">Settings</a></li>
+
+</ul>
+
+<button id="themeBtn">🌙</button>
+
+</nav>
+
+<section class="hero">
+
+<h1>Internship Task Tracker Pro</h1>
+
+<p>
+Organize your internship tasks,
+track your progress and
+complete every assignment on time.
+</p>
+
+</section>
+
+</header>
+
+<main>
+
+<section class="dashboard">
+
+<div class="card">
+
+<h3>Total Tasks</h3>
+
+<p id="totalTasks">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Completed</h3>
+
+<p id="completedTasks">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Pending</h3>
+
+<p id="pendingTasks">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Overdue</h3>
+
+<p id="overdueTasks">0</p>
+
+</div>
+
+</section>
+
+<section class="progress">
+
+<h2>Progress</h2>
+
+<div class="progress-bar">
+
+<div class="progress-fill" id="progressFill"></div>
+
+</div>
+
+<p id="progressText">0% Completed</p>
+
+</section>
+
+<section class="task-form">
+
+<h2>Add New Task</h2>
+
+<input
+type="text"
+id="taskTitle"
+placeholder="Task Title">
+
+<textarea
+id="taskDescription"
+placeholder="Task Description"></textarea>
+
+<select id="priority">
+
+<option>High</option>
+
+<option>Medium</option>
+
+<option>Low</option>
+
+</select>
+
+<select id="category">
+
+<option>HTML</option>
+
+<option>CSS</option>
+
+<option>JavaScript</option>
+
+<option>GitHub</option>
+
+<option>Internship</option>
+
+<option>Learning</option>
+
+<option>Other</option>
+
+</select>
+
+<input type="date" id="dueDate">
+
+<input type="time" id="dueTime">
+
+<button id="addTask">
+
+Add Task
+
+</button>
+
+</section>
+<!-- Search -->
+
+<section class="search-section">
+
+<h2>Search Tasks</h2>
+
+<input
+type="text"
+id="searchTask"
+placeholder="Search tasks...">
+
+</section>
+
+<!-- Filters -->
+
+<section class="filters">
+
+<button class="filter-btn" data-filter="all">
+All
+</button>
+
+<button class="filter-btn" data-filter="pending">
+Pending
+</button>
+
+<button class="filter-btn" data-filter="completed">
+Completed
+</button>
+
+<button class="filter-btn" data-filter="high">
+High Priority
+</button>
+
+</section>
+
+<!-- Task List -->
+
+<section class="task-list">
+
+<h2>Your Tasks</h2>
+
+<div id="tasksContainer">
+
+<!-- Tasks appear here -->
+
+</div>
+
+</section>
+
+<!-- Analytics -->
+
+<section class="analytics">
+
+<h2>Analytics</h2>
+
+<div class="card">
+
+<h3>Completion Rate</h3>
+
+<p id="completionRate">
+0%
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Today's Goal</h3>
+
+<p>
+Finish all internship tasks.
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+
+© 2026 InternPilot |
+Designed by Kudumula Navitha
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
